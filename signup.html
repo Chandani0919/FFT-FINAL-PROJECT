@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8ff">
+  <meta name="description" content="Create a local CareerCompass demo account in this browser.">
+  <title>Create account — CareerCompass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="CareerCompass home"><span class="brand-mark"><i class="fa-solid fa-compass"></i></span><span>career<span class="brand-accent">compass</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="quiz.html">Career quiz</a><a href="results.html">Results</a><a class="account-link" href="login.html">Log in</a></nav>
+  </div></header>
+  <main class="auth-section section-shell">
+    <div class="container auth-layout">
+      <div class="auth-copy"><span class="eyebrow"><span class="eyebrow-dot"></span> A FRESH START</span><h1>Create your<br><span>account.</span></h1><p>Create a browser-only demo account to take the career quiz and access your personalized career paths.</p><div class="auth-demo-warning"><i class="fa-solid fa-triangle-exclamation"></i><span><strong>Demo account only</strong><br>Your account stays in this browser and cannot be recovered or synced. Do not use a real or reused password. This is not secure authentication.</span></div></div>
+      <section class="auth-card" aria-labelledby="signup-title">
+        <span class="step-label">JOIN CAREERCOMPASS</span><h2 id="signup-title">Create account</h2>
+        <form class="auth-form" id="signup-form" novalidate>
+          <label for="signup-name">Your name</label><input id="signup-name" name="name" type="text" autocomplete="name" maxlength="60" required>
+          <label for="signup-email">Email address</label><input id="signup-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="signup-password">Demo password</label><input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="password-help">
+          <p id="password-help" class="auth-field-help">Use at least 8 characters. Do not use a password you use elsewhere.</p>
+          <label for="signup-confirm">Confirm demo password</label><input id="signup-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required>
+          <label class="auth-consent"><input id="demo-consent" type="checkbox" required><span>I understand this is a local browser demo, not a secure or recoverable account.</span></label>
+          <p class="auth-message" id="signup-message" role="status" aria-live="polite"></p>
+          <button class="button button-primary button-full" type="submit">Create demo account <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <p class="auth-switch">Already have a demo account? <a href="login.html">Log in</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>CareerCompass — Browser-only account demo.</span><a href="index.html">Back to home <i class="fa-solid fa-arrow-up"></i></a></div></footer>
+</body>
+</html>

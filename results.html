@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8ff">
+  <meta name="description" content="Explore career suggestions, compare paths, and search real job openings.">
+  <title>Your career results — CareerCompass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/results.css">
+  <script src="js/data.js" defer></script><script src="js/skillgap.js" defer></script><script src="js/roadmap.js" defer></script><script src="js/careers.js" defer></script><script src="js/quiz.js" defer></script><script src="js/auth.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="CareerCompass home"><span class="brand-mark"><i class="fa-solid fa-compass"></i></span><span>career<span class="brand-accent">compass</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="index.html#how-it-works">How it works</a><a href="index.html#careers">Career fields</a><a href="results.html" aria-current="page">My results</a><a href="dashboard.html">Dashboard</a><a class="account-link" href="login.html">Log in</a><button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button><a class="button button-small button-primary nav-cta" href="quiz.html"><i class="fa-solid fa-arrow-right"></i> Retake quiz</a></nav>
+  </div></header>
+  <main>
+    <section class="results-section section hidden" id="results-content">
+      <div class="container">
+        <div class="results-header"><div class="section-heading"><span class="eyebrow">YOUR RESULTS</span><h1>A few paths worth <span>exploring.</span></h1><p>These suggestions are a starting point based on your answers—not a limit on what you can become.</p></div><button class="button button-outline" id="download-report"><i class="fa-solid fa-download"></i> Download my report</button></div>
+        <div class="results-tools"><label class="search-box" for="career-search"><i class="fa-solid fa-magnifying-glass"></i><input id="career-search" type="search" placeholder="Search careers, job titles, or skills..." autocomplete="off"></label><label class="filter-select"><span class="sr-only">Filter careers by domain</span><i class="fa-solid fa-sliders"></i><select id="career-filter"><option value="all">All domains</option></select></label></div>
+        <div class="career-grid" id="career-results"></div><p class="empty-state hidden" id="career-empty">No careers match that search. Try another keyword or domain.</p>
+      </div>
+    </section>
+    <section class="section hidden" id="results-empty"><div class="container empty-state"><h1>No results yet</h1><p>Take the career quiz first to see recommendations tailored to your answers.</p><a class="button button-primary" href="quiz.html">Start the quiz <i class="fa-solid fa-arrow-right"></i></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© <span id="current-year"></span> CareerCompass. Your journey, your direction.</span><a href="index.html">Home <i class="fa-solid fa-arrow-up"></i></a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

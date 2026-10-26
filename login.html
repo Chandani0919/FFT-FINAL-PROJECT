@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f8ff">
+  <meta name="description" content="Sign in to your CareerCompass browser demo account.">
+  <title>Log in — CareerCompass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="CareerCompass home"><span class="brand-mark"><i class="fa-solid fa-compass"></i></span><span>career<span class="brand-accent">compass</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="quiz.html">Career quiz</a><a href="results.html">Results</a><a class="account-link" href="login.html" aria-current="page">Log in</a></nav>
+  </div></header>
+  <main class="auth-section section-shell">
+    <div class="container auth-layout">
+      <div class="auth-copy"><span class="eyebrow"><span class="eyebrow-dot"></span> YOUR CAREER COMPASS</span><h1>Pick up where<br>you <span>left off.</span></h1><p>Log in or create an account to take the career quiz and see your personalized career paths.</p><div class="auth-demo-warning"><i class="fa-solid fa-triangle-exclamation"></i><span><strong>Demo account only</strong><br>This account exists only in this browser. Do not use a real or reused password. It is not secure authentication and does not sync across devices.</span></div></div>
+      <section class="auth-card" aria-labelledby="login-title">
+        <div id="login-form-view">
+          <span class="step-label">WELCOME BACK</span><h2 id="login-title">Log in</h2>
+          <form class="auth-form" id="login-form" novalidate>
+            <label for="login-email">Email address</label><input id="login-email" name="email" type="email" autocomplete="username" required>
+            <label for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required>
+            <p class="auth-message" id="login-message" role="status" aria-live="polite"></p>
+            <button class="button button-primary button-full" type="submit">Log in <i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+          <p class="auth-switch">New to CareerCompass? <a href="signup.html">Create an account</a></p>
+        </div>
+        <div class="auth-signed-in hidden" id="signed-in-view">
+          <span class="auth-success-icon"><i class="fa-solid fa-check"></i></span><span class="step-label">SIGNED IN ON THIS BROWSER</span><h2 id="signed-in-name">Welcome back</h2><p id="signed-in-email"></p>
+          <p class="auth-demo-note">Your demo profile and career data are stored only in this browser and do not sync across devices.</p>
+          <button class="button button-outline button-full" id="logout-button" type="button">Log out</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>CareerCompass — Browser-only account demo.</span><a href="index.html">Back to home <i class="fa-solid fa-arrow-up"></i></a></div></footer>
+</body>
+</html>
